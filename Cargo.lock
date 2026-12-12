@@ -9498,7 +9498,7 @@ dependencies = [
 [[package]]
 name = "webm"
 version = "1.1.0"
-source = "git+https://github.com/rustdesk-org/rust-webm#d2c4d3ac133c7b0e4c0f656da710b48391981e64"
+source = "git+https://github.com/shunzi1220/rust-webm#954d37def9a79487c44c9b1c93471bf76df1b87a"
 dependencies = [
  "webm-sys",
 ]
